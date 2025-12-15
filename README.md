@@ -9,6 +9,6 @@ Frontend Software Engineer @ [Flieber, Inc](https://www.flieber.com/)
 [![YouTube Badge](https://img.shields.io/badge/-Fabrício%20Monteiro-E54F0D?style=flat-square&logo=Youtube&logoColor=white&link=https://www.youtube.com/channel/UCiJHIHP-suKBwZnJRJ47fwA)](https://www.youtube.com/channel/UCiJHIHP-suKBwZnJRJ47fwA)
 
 Hey there! I'm **Fab**, a software developer specialized in front-end development. I love working with Typescript and React but also learning a bit of other stuff too like Node and infrastructure.
-I'm passionate about design and how to build great experience for users.
+I'm passionate about design and how to build great experiences for users.
 
 "[...] because the people who are crazy enough to think they can change the world, are the ones who do."
