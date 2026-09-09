@@ -1,14 +1,17 @@
 
-# Fabrício Monteiro 
+# Fabrício Monteiro
 
-Frontend Software Engineer @ [Flieber, Inc](https://www.flieber.com/)
+Software Engineer @ [Flieber, Inc](https://www.flieber.com/)
 
-[![Twitter Badge](https://img.shields.io/badge/-@fabsmont-3082ab?style=flat-square&labelColor=3082ab&logo=twitter&logoColor=white&link=https://twitter.com/fabsmont)](https://twitter.com/fabsmont) 
-[![Linkedin Badge](https://img.shields.io/badge/-Fabrício%20Monteiro-0A66C2?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/fabmont/)](https://www.linkedin.com/in/fabmont/) 
-[![Gmail Badge](https://img.shields.io/badge/-fabriciosantos47@gmail.com-FFFFFF?style=flat-square&logo=Gmail&logoColor=E55035&link=mailto:fabriciosantos47@gmail.com)](mailto:fabriciosantos47@gmail.com)
-[![YouTube Badge](https://img.shields.io/badge/-Fabrício%20Monteiro-E54F0D?style=flat-square&logo=Youtube&logoColor=white&link=https://www.youtube.com/channel/UCiJHIHP-suKBwZnJRJ47fwA)](https://www.youtube.com/channel/UCiJHIHP-suKBwZnJRJ47fwA)
+Hey there! I'm **Fab**, a software engineer with 8 years of experience — passionate about tech and currently hyper-focused on everything related to AI, from getting stuff done to building the best AI tooling and environment for crafting incredible things (NOT VIBE CODING!!!). Lately I've been shipping a lot of Python/Django code on the backend and React/TypeScript on the frontend.
 
-Hey there! I'm **Fab**, a software developer specialized in front-end development. I love working with Typescript and React but also learning a bit of other stuff too like Node and infrastructure.
-I'm passionate about design and how to build great experiences for users.
+Outside of tech, I love playing guitar while my agent is busy, and spending time with my wife and our dog — Dunk. See how cute he is ⬇
 
-"[...] because the people who are crazy enough to think they can change the world, are the ones who do."
+<img width="140" height="115" alt="dunk" src="https://github.com/user-attachments/assets/be4c3246-a56e-4357-89f0-aa2f9f8cb0c6" />
+
+<br>
+<br>
+<br>
+<br>
+
+Find me on: &nbsp;&nbsp;&nbsp;&nbsp;[X](https://x.com/fabsmont/) ∙ [LinkedIn](https://www.linkedin.com/in/fabmont/) ∙ [E-mail](mailto:fabriciosantos47@gmail.com) ∙ [YouTube](https://www.youtube.com/channel/UCiJHIHP-suKBwZnJRJ47fwA/) ∙ [Website](https://fabmont.vercel.app/)
