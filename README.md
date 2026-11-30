@@ -1,9 +1,9 @@
 
 # Fabrício Monteiro
 
-Software Engineer @ [Flieber, Inc](https://www.flieber.com/)
+Senior Software Engineer
 
-Hey there! I'm **Fab**, a software engineer with 8 years of experience — passionate about tech and currently hyper-focused on everything related to AI, from getting stuff done to building the best AI tooling and environment for crafting incredible things (NOT VIBE CODING!!!). Lately I've been shipping a lot of Python/Django code on the backend and React/TypeScript on the frontend.
+Hey there! I'm **Fab**, a software engineer with 8 years of experience — passionate about tech and currently hyper-focused on everything related to AI, from getting stuff done to building the best AI tooling and environment for crafting incredible things. Lately I've been shipping a lot of Python/Django code on the backend and React/TypeScript on the frontend.
 
 Outside of tech, I love playing guitar while my agent is busy, and spending time with my wife and our dog — Dunk. See how cute he is ⬇
 
@@ -14,4 +14,4 @@ Outside of tech, I love playing guitar while my agent is busy, and spending time
 <br>
 <br>
 
-Find me on: &nbsp;&nbsp;&nbsp;&nbsp;[X](https://x.com/fabsmont/) ∙ [LinkedIn](https://www.linkedin.com/in/fabmont/) ∙ [E-mail](mailto:fabriciosantos47@gmail.com) ∙ [YouTube](https://www.youtube.com/channel/UCiJHIHP-suKBwZnJRJ47fwA/) ∙ [Website](https://fabmont.vercel.app/)
+Find me on: &nbsp;&nbsp;&nbsp;&nbsp;[X](https://x.com/fabsmont/) ∙ [LinkedIn](https://www.linkedin.com/in/fabmont/) ∙ [E-mail](mailto:fabriciosantos47@gmail.com) ∙ [YouTube](https://www.youtube.com/channel/UCiJHIHP-suKBwZnJRJ47fwA/) ∙ [Website](https://fabmonteiro.dev/)
